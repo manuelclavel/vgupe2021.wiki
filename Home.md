@@ -68,7 +68,7 @@ Welcome to the vgupe2021 wiki!
 9. Nguyen Tien , Dat
 10. Hoang Xuan , Bac	
 
-# Constraints
+# Data constraints (15/3/2021)
 
 - A class has a code. The code should be unique. A class has also a size [the number of students in the "class"]							
 - A module has a code and a name. The code should be unique. The name can be "duplicated" [e.g., "Calculus"]							
@@ -84,4 +84,10 @@ Welcome to the vgupe2021 wiki!
 - In each academic year, a program is offered by at most one faculty. (A program many not be offered in some academic years)							
 - In each academic year, a module is offered by at most one program. (A module may not be offered in a program in some academic years)							
 - A class belongs to exactly one module. A class is offered in exactly one semester. A class has any number of lecturers.							
+
+# Homework 1 (due: 17/3/2021)
+- Create database 
+- Implement a stored procedure 
+GetTotalClassesSize(academic_year, semester, faculty, program, module, lecturer, class). It should 
+return the SUM of the "sizes" of all the classes of the given lecturer, for the given module, in the given program, of the given faculty, in the given semester, for the given academic year. If the value of an argument is "NULL",  it means that the corresponding "filter" is not used.
 
