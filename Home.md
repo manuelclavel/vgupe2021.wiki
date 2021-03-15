@@ -24,42 +24,64 @@ Welcome to the vgupe2021 wiki!
 8. Ha Xuan, Huy
 9. Nguyen Phan Yen, Ngan
 
+## Group 3
+1. Nguyen Duy, Khang
+2. Nguyen Cao, Khiem
+3. Le Anh, Khoa
+4. Truong Minh, Khoa
+5. Nguyen Ba, Le
+6. Phan Nguyen, Long
+7. Le Nguyen Phan, Long
+8. Truong Hoang Phuong, Nhu
 
-Nguyen Duy	Khang	Gruop 3
-Nguyen Cao	Khiem	Group 3
-Le Anh	Khoa	Group 3
-Truong Minh	Khoa	Group 3
-Nguyen Ba	Le	Group 3
-Phan Nguyen	Long	Group 3
-Le Nguyen Phan	Long	Group 3
-		Group 3
-Le Duc	Nghia	Group 4
-Phuong Hong	Nguyen	Group 4
-Le Vinh	Nguyen	Group 4
-Tran Minh	Nguyen	Group 4
-Dinh Cong Duy	Nguyen	Group 4
-Nguyen Thuan	Phat	Group 4
-Tran Huu	Phuc	Group 4
-Deo Dang	Quang	Group 4
-Ngo Minh	Thai	Group 5
-Ngo Quoc	Thai	Group 5
-Nguyen Duc Huu	Thien	Group 5
-Hoang Le Minh	Thong	Group 5
-Nguyen Huu	Thuan	Group 5
-Vo Huynh Minh	Tri	Group 5
-Nguyen Dang	Khoa	Group 5
-Vo Thanh Minh	Khoi	Group 5
-Tran Phan Phuc	Long	Group 6
-Phan Thai	Luan	Group 6
-Tran Duc Cao	Nguyen	Group 6
-Tran Trung	Quan	Group 6
-Nguyen Gia Kim	Thien	Group 6
-Chau Trac	Thinh	Group 6
-Dao Thien	Tuoc	Group 6
-Vu Duc	Hai	Group 6
-Nguyen Tien 	Dat	Group 6
-Hoang Xuan 	Bac	
+## Group 4
+1. Le Duc, Nghia
+2. Phuong Hong, Nguyen
+3. Le Vinh, Nguyen
+4. Tran Minh, Nguyen
+5. Dinh Cong Duy, Nguyen
+6. Nguyen Thuan, Phat
+7. Tran Huu, Phuc
+8. Deo Dang, Quang
+9. Nguyen Vu Thuy, Trang
 
+## Group 5
+1. Ngo Minh, Thai
+2. Ngo Quoc, Thai
+3. Nguyen Duc Huu, Thien
+4. Hoang Le Minh, Thong
+5. Nguyen Huu, Thuan
+6. Vo Huynh Minh, Tri
+7. Nguyen Dang, Khoa
+8. Vo Thanh Minh, Khoi
+9. Le Hai, Yen
+
+## Group 6
+1. Tran Phan Phuc, Long
+2. Phan Thai, Luan
+3. Tran Duc Cao, Nguyen
+4. Tran Trung, Quan
+5. Nguyen Gia Kim, Thien
+6. Chau Trac, Thinh
+7. Dao Thien, Tuoc
+8. Vu Duc, Hai
+9. Nguyen Tien , Dat
+10. Hoang Xuan , Bac	
 
 # Constraints
+
+- A class has a code. The code should be unique. A class has also a size [the number of students in the "class"]							
+- A module has a code and a name. The code should be unique. The name can be "duplicated" [e.g., "Calculus"]							
+- A program has a code [e.g., "CSE"] and a name [e.g., "Computer Sciece"]. The code should be unique.							
+- A faculty has a code and a name. The code should be unique.							
+- A lecturer has a code and a name. The code should be unique. 							
+- A semester has a code. The code should be unique.							
+- An academic year has a code. The code should be unique.							
+- A questionnaire is filled for exactly one class and exactly one lecturer.							
+							
+							
+- In each academic year, a faculty may or may not exist.							
+- In each academic year, a program is offered by at most one faculty. (A program many not be offered in some academic years)							
+- In each academic year, a module is offered by at most one program. (A module may not be offered in a program in some academic years)							
+- A class belongs to exactly one module. A class is offered in exactly one semester. A class has any number of lecturers.							
 
