@@ -48,13 +48,12 @@ Welcome to the vgupe2021 wiki!
 ## Group 5
 1. Ngo Minh, Thai
 2. Ngo Quoc, Thai
-3. Nguyen Duc Huu, Thien
-4. Hoang Le Minh, Thong
-5. Nguyen Huu, Thuan
-6. Vo Huynh Minh, Tri
-7. Nguyen Dang, Khoa
-8. Vo Thanh Minh, Khoi
-9. Le Hai, Yen
+3. Hoang Le Minh, Thong
+4. Nguyen Huu, Thuan
+5. Vo Huynh Minh, Tri
+6. Nguyen Dang, Khoa
+7. Vo Thanh Minh, Khoi
+8. Le Hai, Yen
 
 ## Group 6
 1. Tran Phan Phuc, Long
