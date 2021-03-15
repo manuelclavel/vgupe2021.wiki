@@ -25,14 +25,11 @@ Welcome to the vgupe2021 wiki!
 9. 14597, Nguyen Phan Yen, Ngan
 
 ## Group 3
-1. 14279, Nguyen Duy, Khang
-2. 14716, Nguyen Cao, Khiem
-3. 14577, Le Anh, Khoa
-4. 14321, Truong Minh, Khoa
-5. 14261, Nguyen Ba, Le
-6. 14472, Phan Nguyen, Long
-7. 14742, Le Nguyen Phan, Long
-8. 14422, Truong Hoang Phuong, Nhu
+1. 14321, Truong Minh, Khoa
+2. 14261, Nguyen Ba, Le
+3. 14472, Phan Nguyen, Long
+4. 14742, Le Nguyen Phan, Long
+5. 14422, Truong Hoang Phuong, Nhu
 
 ## Group 4
 1. 14706, Le Duc, Nghia
