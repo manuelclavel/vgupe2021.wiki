@@ -36,6 +36,7 @@ Welcome to the vgupe2021 wiki!
 2. 15018, Le Vinh, Nguyen
 3. 14719, Nguyen Thuan, Phat
 4. 14852, Nguyen Vu Thuy, Trang
+5. Tran Huu, Phuc
 
 ## Group 5
 1. 14553, Ngo Minh, Thai
