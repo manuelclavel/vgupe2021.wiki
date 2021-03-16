@@ -32,15 +32,10 @@ Welcome to the vgupe2021 wiki!
 5. 14422, Truong Hoang Phuong, Nhu
 
 ## Group 4
-1. 14706, Le Duc, Nghia
-2. 14939, Phuong Hong, Nguyen
-3. 15018, Le Vinh, Nguyen
-4. 14485, Tran Minh, Nguyen
-5. 14689, Dinh Cong Duy, Nguyen
-6. 14719, Nguyen Thuan, Phat
-7. 14665, Tran Huu, Phuc
-8. 14559, Deo Dang, Quang
-9. 14852, Nguyen Vu Thuy, Trang
+1. 14939, Phuong Hong, Nguyen
+2. 15018, Le Vinh, Nguyen
+3. 14719, Nguyen Thuan, Phat
+4. 14852, Nguyen Vu Thuy, Trang
 
 ## Group 5
 1. 14553, Ngo Minh, Thai
