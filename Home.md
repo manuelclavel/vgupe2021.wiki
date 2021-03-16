@@ -10,8 +10,7 @@ Welcome to the vgupe2021 wiki!
 5. 14302, Le Truong, Duong
 6. 14388, Tran Cong, Duy
 7. 15355, Hoang Cao, Duy
-8. 15382, Ly Quoc, Hao
-9. 14328, Dang Ngan, Ha
+8. 14328, Dang Ngan, Ha
 
 ## Group 2
 1. 14923, Vuong Chi, Hieu
