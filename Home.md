@@ -71,7 +71,8 @@ Welcome to the vgupe2021 wiki!
 - In each academic year, a faculty may or may not exist.							
 - In each academic year, a program is offered by at most one faculty. (A program many not be offered in some academic years)							
 - In each academic year, a module is offered by at most one program. (A module may not be offered in a program in some academic years)							
-- A class belongs to exactly one module. A class is offered in exactly one semester. A class has any number of lecturers.							
+- A class belongs to exactly one module. A class is offered in exactly one semester. A class has any number of lecturers.	
+- A semester belongs to exactly one academic year.						
 
 # Homework 1 (due: 17/3/2021)
 - Create a database satisfying the above data constraints.
