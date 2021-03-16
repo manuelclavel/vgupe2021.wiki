@@ -41,12 +41,10 @@ Welcome to the vgupe2021 wiki!
 ## Group 5
 1. 14553, Ngo Minh, Thai
 2. 14462, Ngo Quoc, Thai
-3. 14352, Hoang Le Minh, Thong
-4. 14350, Nguyen Huu, Thuan
-5. 15449, Vo Huynh Minh, Tri
-6. 14322, Nguyen Dang, Khoa
-7. 14306, Vo Thanh Minh, Khoi
-8. 14952, Le Hai, Yen
+3. 14350, Nguyen Huu, Thuan
+4. 14322, Nguyen Dang, Khoa
+5. 14306, Vo Thanh Minh, Khoi
+6. 14952, Le Hai, Yen
 
 ## Group 6
 1. 15124, Tran Phan Phuc, Long
