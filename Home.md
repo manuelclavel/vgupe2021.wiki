@@ -6,11 +6,10 @@ Welcome to the vgupe2021 wiki!
 1. 14618, Huynh Nhut, Anh
 2. 14637, Lam Xuan, Bach
 3. 14466, Nguyen Lam Duy,Dat
-4. 14342, Nguyen Tri, Dung
-5. 14302, Le Truong, Duong
-6. 14388, Tran Cong, Duy
-7. 15355, Hoang Cao, Duy
-8. 14328, Dang Ngan, Ha
+4. 14302, Le Truong, Duong
+5. 14388, Tran Cong, Duy
+6. 15355, Hoang Cao, Duy
+7. 14328, Dang Ngan, Ha
 
 ## Group 2
 1. 14923, Vuong Chi, Hieu
