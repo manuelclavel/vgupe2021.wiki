@@ -15,11 +15,11 @@ In particular, Jersey 2.x will not work in Apache Tomcat 10.
 # Instructions:
 
 1. Create a Eclipse Dynamic Web Project (Java EE).
-  * `New | Dynamic Web Project` (Dynamic web module version as 3.1)
+   * `New | Dynamic Web Project` (Dynamic web module version as 3.1)
 
 2. Convert to Maven project
 
-  * Right click. `Configure | Convert to Maven project`
+   * Right click. `Configure | Convert to Maven project`
 
 3. Replace the `packaging`, `dependencies`, and `build` sections  of the (auto-generated) file `pom.xml` with the following information:
 
