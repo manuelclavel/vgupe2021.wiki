@@ -123,14 +123,15 @@ In particular, Jersey 2.x will not work in Apache Tomcat 10.
 - YOUR-PACKAGE-NAME is the name of the package containing the Java classes that implement your APIs. If needed, create this package under the folder `Java Resources | src`.
 - YOUR-URL-PATTERN is the URL (within your domain) where your APIs are accessible.
 
-### Examples
+### Example
 
-* Assuming that 
+* Assuming that in your `web.xml` file:
+
   - NAME-OF-YOUR-PROJECT = `Questionnaire`
   - YOUR-URL-PATTERN = `/rest/*` 
   - YOUR-PACKAGE-NAME = `com.vgu.sqm.questionnaire`
 
-* Suppose that the following class is declared in the package `com.vgu.sqm.questionnaire`:
+* Suppose that the class `ExampleResource` is declared in the package `com.vgu.sqm.questionnaire`:
 
 ```java
 package com.vgu.sqm.questionnaire;
@@ -149,6 +150,16 @@ public class ExampleResource {
 	}
 }
 ```
+
+* Run the project on your local Tomcat server. Right click `Run As | Run on Server`
+* In your browser, type: 
+
+    http://localhost:8080/Questionnaire/rest/example
+
+* The browser displays:
+
+   Hello World!
+
 
 
 
