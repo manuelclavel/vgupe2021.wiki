@@ -94,8 +94,8 @@ In particular, Jersey 2.x will not work in Apache Tomcat 10.
 3. Update the project.
    * Right click. `Maven | Update Project ...`
 
-### Web apps. Servlets
-4. If needed, create a `web.xml` file within the (auto-generated) folder `WebContent | WEB-INF`
+### Servlets
+4. Create a `web.xml` file within the (auto-generated) folder `WebContent | WEB-INF`
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
