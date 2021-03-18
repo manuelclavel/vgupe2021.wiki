@@ -3,11 +3,18 @@ The following instructions have been tested on:
 
 * Eclipse IDE for Enterprise Java Developers (includes Incubating components).
 Version: 2020-06 (4.16.0). Build id: 20200615-1200
+* Java™ Platform, Standard Edition Development Kit (JDK™) 11 (11.0.10). 
+   * Java 11 is a LTS (long-term support) version.
+   * OpenJDK community provides long-term support for Java 11.
+* Apache Tomcat 9 (9.0.37)
+   * There is a significant breaking change between Tomcat 9.0.x and Tomcat 10.0.x. 
+Tomcat 10 is targetet at Jakarta EE 9. Tomcat 9 is  targeted at Java EE 8.
+In particular, Jersey 2.x will not work in Apache Tomcat 10.  
 
 # Instructions:
 
-1. Create a Eclipse Dynamic Web Project 
-* `New | Dynamic Web Project`
+1. Create a Eclipse Dynamic Web Project (Java EE).
+* `New | Dynamic Web Project` (Dynamic web module version as 3.1)
 
 2. Convert to Maven project
 
