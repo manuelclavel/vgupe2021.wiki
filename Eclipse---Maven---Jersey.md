@@ -1,6 +1,6 @@
 # Caveat
 The following instructions have been tested on:
-
+* Linux Ubuntu 18.04.5 LTS
 * Eclipse IDE for Enterprise Java Developers (includes Incubating components).
 Version: 2020-06 (4.16.0). Build id: 20200615-1200
 * Java™ Platform, Standard Edition Development Kit (JDK™) 11 (11.0.10). 
@@ -159,8 +159,3 @@ public class ExampleResource {
 * The browser displays:
 
    Hello World!
-
-
-
-
-http://localhost:8080/Questionnaire/rest/example
