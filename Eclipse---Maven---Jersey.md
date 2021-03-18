@@ -109,7 +109,7 @@ In particular, Jersey 2.x will not work in Apache Tomcat 10.
 		<servlet-class>org.glassfish.jersey.servlet.ServletContainer</servlet-class>
 		<init-param>
 			<param-name>jersey.config.server.provider.packages</param-name>
-			<param-value>com.vgu.sqm.vsa</param-value>
+			<param-value>YOUR-PACKAGE-NAME</param-value>
 		</init-param>
 		<load-on-startup>1</load-on-startup>
 	</servlet>
@@ -118,5 +118,6 @@ In particular, Jersey 2.x will not work in Apache Tomcat 10.
 		<url-pattern>/rest/*</url-pattern>
 	</servlet-mapping>
 </web-app>
-
 ```
+
+- `YOUR-PACKAGE-NAME` is the name of the package that contains the Java classes that implement your APIs. If needed, create this package under the folder `Java Resources | src`.
