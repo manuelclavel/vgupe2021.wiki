@@ -14,46 +14,46 @@ Version: 2020-06 (4.16.0). Build id: 20200615-1200
 * Right click. `Configure | Convert to Maven project`
 
 3. Replace the `dependencies` and `build` sections  of the (auto-generated) file `pom.xml' with the following information:
-  `<dependencies>`
-  `<dependency>`
-    `<groupId>org.glassfish.jersey.containers</groupId>`
-    `<artifactId>jersey-container-servlet</artifactId>`
-    `<version>2.29.1</version>`
-  `</dependency>`
-  `<dependency>`
-    `<groupId>org.glassfish.jersey.inject</groupId>`
-    `<artifactId>jersey-hk2</artifactId>`
-    `<version>2.29.1</version>`
-  `</dependency>`
-  `<!-- https://mvnrepository.com/artifact/org.glassfish/javax.json -->`
-  `<dependency>`
-    `<groupId>org.glassfish</groupId>`
-    `<artifactId>javax.json</artifactId>`
-    `<version>1.1.4</version>`
-  `</dependency>`
-  `<!-- https://mvnrepository.com/artifact/org.glassfish.jersey.media/jersey-media-json-jackson -->`
-  `<dependency>`
-    `<groupId>org.glassfish.jersey.media</groupId>`
-    `<artifactId>jersey-media-json-jackson</artifactId>`
-    `<version>2.27</version>`
-  `</dependency>`
-  `<!-- https://mvnrepository.com/artifact/mysql/mysql-connector-java -->`
-  `<dependency>`
-    `<groupId>mysql</groupId>`
-    `<artifactId>mysql-connector-java</artifactId>`
-    `<version>8.0.22</version>`
-  `</dependency>`
-  `<!-- https://mvnrepository.com/artifact/io.jsonwebtoken/jjwt -->`
-  `<dependency>`
-    `<groupId>io.jsonwebtoken</groupId>`
-    `<artifactId>jjwt</artifactId>`
-    `<version>0.9.1</version>`
-  `</dependency>`
-  `</dependencies>`
+    `<dependencies>`
+      `<dependency>`
+        `<groupId>org.glassfish.jersey.containers</groupId>`
+        `<artifactId>jersey-container-servlet</artifactId>`
+        `<version>2.29.1</version>`
+      `</dependency>`
+      `<dependency>`
+        `<groupId>org.glassfish.jersey.inject</groupId>`
+        `<artifactId>jersey-hk2</artifactId>`
+        `<version>2.29.1</version>`
+      `</dependency>`
+      `<!-- https://mvnrepository.com/artifact/org.glassfish/javax.json -->`
+      `<dependency>`
+        `<groupId>org.glassfish</groupId>`
+        `<artifactId>javax.json</artifactId>`
+        `<version>1.1.4</version>`
+      `</dependency>`
+      `<!-- https://mvnrepository.com/artifact/org.glassfish.jersey.media/jersey-media-json-jackson -->`
+      `<dependency>`
+        `<groupId>org.glassfish.jersey.media</groupId>`
+        `<artifactId>jersey-media-json-jackson</artifactId>`
+        `<version>2.27</version>`
+      `</dependency>`
+      `<!-- https://mvnrepository.com/artifact/mysql/mysql-connector-java -->`
+      `<dependency>`
+        `<groupId>mysql</groupId>`
+        `<artifactId>mysql-connector-java</artifactId>`
+        `<version>8.0.22</version>`
+      `</dependency>`
+      `<!-- https://mvnrepository.com/artifact/io.jsonwebtoken/jjwt -->`
+      `<dependency>`
+        `<groupId>io.jsonwebtoken</groupId>`
+        `<artifactId>jjwt</artifactId>`
+        `<version>0.9.1</version>`
+      `</dependency>`
+      `</dependencies>`
 
-  `<build>`
-    `<sourceDirectory>src</sourceDirectory>`    
-    `<plugins>`
+      `<build>`
+        `<sourceDirectory>src</sourceDirectory>`    
+        `<plugins>`
             `<plugin>`
              `<groupId>org.apache.maven.plugins</groupId>`
                 `<artifactId>maven-compiler-plugin</artifactId>`
@@ -72,8 +72,8 @@ Version: 2020-06 (4.16.0). Build id: 20200615-1200
                     `<failOnMissingWebXml>false</failOnMissingWebXml>`
                 `</configuration>`
             `</plugin>`
-     `</plugins>`  
-  `</build>`
+         `</plugins>`  
+      `</build>`
 
 
 
