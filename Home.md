@@ -2,14 +2,16 @@ Welcome to the vgupe2021 wiki!
 
 # Groups
 ## Group 1
+1. 14388, Tran Cong,  Duy (front-end)
+2. 14466, Nguyen Lam Duy,  Dat (front-end)
+3. 14553, Ngo Minh, Thai (front-end)
+4. 14618, Huynh Nhut, Anh (back-end, application)
+5. 14328, Dang Ngan, Ha (back-end, application)
+6. 14462, Ngo Quoc, Thai (back-end, application)
+7. 14302, Le Truong, Duong (back-end, database)
+8. 14637, Lam Xuan, Bach (back-end, database)
+9. 15355, Hoang Cao, Duy (team leader)
 
-1. 14618, Huynh Nhut, Anh
-2. 14637, Lam Xuan, Bach
-3. 14466, Nguyen Lam Duy,Dat
-4. 14302, Le Truong, Duong
-5. 14388, Tran Cong, Duy
-6. 15355, Hoang Cao, Duy
-7. 14328, Dang Ngan, Ha
 
 ## Group 2
 1. 14708, Phạm Việt, Hoàng (team leader)
@@ -36,24 +38,22 @@ Welcome to the vgupe2021 wiki!
 11. 14952, Le Hai, Yen 
 
 ## Group 5
-1. 14553, Ngo Minh, Thai
-2. 14462, Ngo Quoc, Thai
+1. 
 3. 14350, Nguyen Huu, Thuan
 4. 14322, Nguyen Dang, Khoa
-5. 14306, Vo Thanh Minh, Khoi
 6. 14952, Le Hai, Yen
 
 ## Group 6
 1. 15124, Tran Phan Phuc, Long
-2. 13174, Phan Thai, Luan
-3. 14117, Tran Duc Cao, Nguyen
-4. 13886, Tran Trung, Quan
-5. 16052, Nguyen Gia Kim, Thien
-6. 14547, Chau Trac, Thinh
-7. 13471, Dao Thien, Tuoc
-8. 13872, Vu Duc, Hai
-9. 13948, Nguyen Tien , Dat
-10. 13298 Hoang Xuan , Bac	
+2. 13886, Tran Trung, Quan
+3. 16052, Nguyen Gia Kim, Thien
+4. 14547, Chau Trac, Thinh (team leader)
+5. 13471, Dao Thien, Tuoc
+6. 13872, Vu Duc, Hai
+7. 13948, Nguyen Tien , Dat
+8. 13298 Hoang Xuan , Bac	
+9. 14306, Vo Thanh Minh, Khoi
+
 
 # Data constraints (15/3/2021)
 
