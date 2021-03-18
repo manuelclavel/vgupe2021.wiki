@@ -7,12 +7,11 @@ Version: 2020-06 (4.16.0). Build id: 20200615-1200
 # Instructions:
 
 1. Create a Eclipse Dynamic Web Project 
-
-  - `New | Dynamic Web Project`
+* `New | Dynamic Web Project`
 
 2. Convert to Maven project
 
-  - Right click. `Configure | Convert to Maven project`
+* Right click. `Configure | Convert to Maven project`
 
 3. Replace the `dependencies` and `build` sections  of the (auto-generated) file `pom.xml' with the following information:
   `<dependencies>`
