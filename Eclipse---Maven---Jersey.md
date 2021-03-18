@@ -1,28 +1,20 @@
 # Caveat
 The following instructions have been tested on:
 
-- Eclipse IDE for Enterprise Java Developers (includes Incubating components).
+  - Eclipse IDE for Enterprise Java Developers (includes Incubating components).
 Version: 2020-06 (4.16.0). Build id: 20200615-1200
 
 # Instructions:
 
 1. Create a Eclipse Dynamic Web Project 
 
-- `New | Dynamic Web Project`
+  - `New | Dynamic Web Project`
 
 2. Convert to Maven project
 
-- Right click. `Configure | Convert to Maven project`
+  - Right click. `Configure | Convert to Maven project`
 
-3. Replace the (auto-generated) file `pom.xml' with the following:
-
-
-`<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">`
-  `<modelVersion>4.0.0</modelVersion>`
-  `<groupId>YOUR-PROJECT-NAME</groupId>`
-  `<artifactId>YOUR-PROJECT-NAME</artifactId>`
-  `<version>YOUR-PROJECT-VERSION</version>`
-  `<packaging>war</packaging>`
+3. Replace the `dependencies` and `build` sections  of the (auto-generated) file `pom.xml' with the following information:
   `<dependencies>`
   `<dependency>`
     `<groupId>org.glassfish.jersey.containers</groupId>`
@@ -59,6 +51,7 @@ Version: 2020-06 (4.16.0). Build id: 20200615-1200
     `<version>0.9.1</version>`
   `</dependency>`
   `</dependencies>`
+
   `<build>`
     `<sourceDirectory>src</sourceDirectory>`    
     `<plugins>`
@@ -82,7 +75,6 @@ Version: 2020-06 (4.16.0). Build id: 20200615-1200
             `</plugin>`
      `</plugins>`  
   `</build>`
-`</project>`
 
 
 
