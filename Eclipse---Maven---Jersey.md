@@ -13,15 +13,9 @@ Version: 2020-06 (4.16.0). Build id: 20200615-1200
 
 * Right click. `Configure | Convert to Maven project`
 
-3. Replace the `dependencies` and `build` sections  of the (auto-generated) file `pom.xml' with the following information:
+3. Replace the `packaging`, `dependencies`, and `build` sections  of the (auto-generated) file `pom.xml` with the following information:
+
 ```xml
- <project xmlns="http://maven.apache.org/POM/4.0.0"
-	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
-	<modelVersion>4.0.0</modelVersion>
-	<groupId>SQMVSA</groupId>
-	<artifactId>SQMVSA</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
 	<packaging>war</packaging>
 	<dependencies>
 		<dependency>
@@ -84,7 +78,6 @@ Version: 2020-06 (4.16.0). Build id: 20200615-1200
 			</plugin>
 		</plugins>
 	</build>
-</project>
 ```
 
 
