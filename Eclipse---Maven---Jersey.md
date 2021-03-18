@@ -1,7 +1,7 @@
 # Caveat
 The following instructions have been tested on:
 
-  - Eclipse IDE for Enterprise Java Developers (includes Incubating components).
+* Eclipse IDE for Enterprise Java Developers (includes Incubating components).
 Version: 2020-06 (4.16.0). Build id: 20200615-1200
 
 # Instructions:
