@@ -115,9 +115,41 @@ In particular, Jersey 2.x will not work in Apache Tomcat 10.
 	</servlet>
 	<servlet-mapping>
 		<servlet-name>NAME-OF-YOUR-PROJECT</servlet-name>
-		<url-pattern>/rest/*</url-pattern>
+		<url-pattern>/YOUR-URL-PATTERN</url-pattern>
 	</servlet-mapping>
 </web-app>
 ```
 
-- `YOUR-PACKAGE-NAME` is the name of the package that contains the Java classes that implement your APIs. If needed, create this package under the folder `Java Resources | src`.
+- YOUR-PACKAGE-NAME is the name of the package containing the Java classes that implement your APIs. If needed, create this package under the folder `Java Resources | src`.
+- YOUR-URL-PATTERN is the URL (within your domain) where your APIs are accessible.
+
+### Examples
+
+* Assuming that 
+  - NAME-OF-YOUR-PROJECT = `Questionnaire`
+  - YOUR-URL-PATTERN = `/rest/*` 
+  - YOUR-PACKAGE-NAME = `com.vgu.sqm.questionnaire`
+
+* Suppose that the following class is declared in the package `com.vgu.sqm.questionnaire`:
+
+```java
+package com.vgu.sqm.questionnaire;
+
+import java.sql.SQLException;
+
+import javax.naming.NamingException;
+import javax.ws.rs.GET;
+import javax.ws.rs.Path;
+
+@Path("/example")
+public class ExampleResource {
+	@GET
+	public String getMessage() throws SQLException, NamingException   {
+		return "Hello World!";
+	}
+}
+```
+
+
+
+http://localhost:8080/Questionnaire/rest/example
