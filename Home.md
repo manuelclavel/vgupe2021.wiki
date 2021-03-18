@@ -12,29 +12,28 @@ Welcome to the vgupe2021 wiki!
 7. 14328, Dang Ngan, Ha
 
 ## Group 2
-1. 14708, Phạm Việt Hoàng (team leader)
-2. 14923, Vương Chí Hiếu
-3. 15041, Vũ Việt Hoàng
-4. 14347, Trần Văn Hưng
-5. 14450, Phạm Minh Huy
-6. 14337, Phan Công Huy
-7. 15268, Hà Xuân Huy
-8. 14597, Nguyễn Phan Yến Ngân
-9. 14322, Nguyễn Đăng Khoa
+1. 14708, Phạm Việt, Hoàng (team leader)
+2. 14923, Vương Chí, Hiếu
+3. 15041, Vũ Việt, Hoàng
+4. 14347, Trần Văn, Hưng
+5. 14450, Phạm Minh, Huy
+6. 14337, Phan Công, Huy
+7. 15268, Hà Xuân, Huy
+8. 14597, Nguyễn Phan Yến, Ngân
+9. 14322, Nguyễn Đăng, Khoa
 
-## Group 3
+## Group 3-4
 1. 14321, Truong Minh, Khoa
 2. 14261, Nguyen Ba, Le
-3. 14472, Phan Nguyen, Long
+3. 14472, Phan Nguyen, Long (team leader)
 4. 14742, Le Nguyen Phan, Long
 5. 14422, Truong Hoang Phuong, Nhu
-
-## Group 4
-1. 14939, Phuong Hong, Nguyen
-2. 15018, Le Vinh, Nguyen
-3. 14719, Nguyen Thuan, Phat
-4. 14852, Nguyen Vu Thuy, Trang
-5. Tran Huu, Phuc
+6. 14939, Phuong Hong, Nguyen
+7. 15018, Le Vinh, Nguyen
+8. 14719, Nguyen Thuan, Phat
+9. 14852, Nguyen Vu Thuy, Trang
+10. Tran Huu, Phuc
+11. 14952, Le Hai, Yen 
 
 ## Group 5
 1. 14553, Ngo Minh, Thai
