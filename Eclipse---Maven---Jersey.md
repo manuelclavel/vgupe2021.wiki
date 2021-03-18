@@ -14,9 +14,12 @@ In particular, Jersey 2.x will not work in Apache Tomcat 10.
 
 # Instructions:
 
+## Java EE
+
 1. Create a Eclipse Dynamic Web Project (Java EE).
    * `New | Dynamic Web Project` (Dynamic web module version as 3.1)
 
+### Libraries
 2. Convert to Maven project
 
    * Right click. `Configure | Convert to Maven project`
@@ -88,7 +91,32 @@ In particular, Jersey 2.x will not work in Apache Tomcat 10.
 	</build>
 ```
 
+3. Update the project.
+   * Right click. `Maven | Update Project ...`
 
+### Web apps. Servlets
+4. If needed, create a `web.xml` file within the (auto-generated) folder `WebContent | WEB-INF`
 
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+	xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+	id="WebApp_ID" version="3.1">
+	<display-name>NAME-OF-YOUR-PROJECT</display-name>
+	<servlet>
+		<servlet-name>NAME-OF-YOUR-PROJECT</servlet-name>
+		<servlet-class>org.glassfish.jersey.servlet.ServletContainer</servlet-class>
+		<init-param>
+			<param-name>jersey.config.server.provider.packages</param-name>
+			<param-value>com.vgu.sqm.vsa</param-value>
+		</init-param>
+		<load-on-startup>1</load-on-startup>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>NAME-OF-YOUR-PROJECT</servlet-name>
+		<url-pattern>/rest/*</url-pattern>
+	</servlet-mapping>
+</web-app>
 
-3. If needed, create a `web.xml` file within the (auto-generated) folder `WebContent | WEB-INF`
+```
