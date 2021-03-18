@@ -7,6 +7,7 @@ Version: 2020-06 (4.16.0). Build id: 20200615-1200
    * Java 11 is a LTS (long-term support) version.
    * OpenJDK community provides long-term support for Java 11.
 * Apache Tomcat 9 (9.0.37)
+   * Apache Tomcat 9 requires Java 8 or later
    * There is a significant breaking change between Tomcat 9.0.x and Tomcat 10.0.x. 
 Tomcat 10 is targetet at Jakarta EE 9. Tomcat 9 is  targeted at Java EE 8.
 In particular, Jersey 2.x will not work in Apache Tomcat 10.  
