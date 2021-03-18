@@ -15,8 +15,9 @@ Version: 2020-06 (4.16.0). Build id: 20200615-1200
 
 3. Replace the `dependencies` and `build` sections  of the (auto-generated) file `pom.xml' with the following information:
 
- <dependencies>
- <dependency>`
+    <dependencies>
+    <dependency>
+
         `<groupId>org.glassfish.jersey.containers</groupId>`
         `<artifactId>jersey-container-servlet</artifactId>`
         `<version>2.29.1</version>`
