@@ -37,12 +37,6 @@ Welcome to the vgupe2021 wiki!
 10. Tran Huu, Phuc
 11. 14952, Le Hai, Yen 
 
-## Group 5
-1. 
-3. 14350, Nguyen Huu, Thuan
-4. 14322, Nguyen Dang, Khoa
-6. 14952, Le Hai, Yen
-
 ## Group 6
 1. 15124, Tran Phan Phuc, Long
 2. 13886, Tran Trung, Quan
