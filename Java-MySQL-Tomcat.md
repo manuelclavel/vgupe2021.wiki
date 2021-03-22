@@ -75,12 +75,12 @@ all web applications and it's independent of any applications.
 ```
 # Example
 ```java
-@Path("/questionnaire")
+@Path("/programs")
 public class QuestionnaireResource {
 	
-	@Path("/message")
+	@Path("/count")
 	@GET
-	public Response getMessage() throws SQLException, NamingException   {
+	public Response getProgramsCount() throws SQLException, NamingException   {
 		
 		Connection db = Configuration.getAcademiaConnection();
 		try {
