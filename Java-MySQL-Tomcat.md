@@ -62,3 +62,14 @@ all web applications and it's independent of any applications.
 ```
 	
 
+#### Maven. Dependency. MySQL Connector Java
+- JDBC Type 4 driver for MySQL
+
+```xml
+<!-- https://mvnrepository.com/artifact/mysql/mysql-connector-java -->
+		<dependency>
+			<groupId>mysql</groupId>
+			<artifactId>mysql-connector-java</artifactId>
+			<version>8.0.22</version>
+		</dependency>
+```
