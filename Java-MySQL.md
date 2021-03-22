@@ -1,3 +1,7 @@
+# JDBC
+- Java Database Connectivity (JDBC) is an application programming interface (API) for the programming language Java, which defines how a client may access a database. 
+- It is a Java-based data access technology used for Java database connectivity. It is part of the Java Standard Edition platform, from Oracle Corporation.
+
 # Data source
 [DataSource](https://docs.oracle.com/en/java/javase/11/docs/api/java.sql/javax/sql/DataSource.html)
 
@@ -20,3 +24,42 @@ public class Configuration {
 	} 
 }
 ```
+
+## Context
+
+- This interface represents a naming context, which consists of a set of name-to-object bindings. 
+- It contains methods for examining and updating these bindings. 
+
+### Naming Environment for J2EE Application Components
+
+- The namespace for objects looked up in a J2EE environment is organized into different subcontexts, with the standard prefix `java:comp/env`. In particular,
+  - Resource Manager = JDBC
+  - Connection Factory Type = `javax.sql.DataSource`
+  - JNDI Subcontext = `java:comp/env/jdbc`
+
+- Java Database Connectivity (JDBC) is an application programming interface (API) for the programming language Java, which defines how a client may access a database. It is a Java-based data access technology used for Java database connectivity. It is part of the Java Standard Edition platform, from Oracle Corporation.
+	
+### Configuring Resources in a Web Application
+
+- The resources that you use in a Web application are generally deployed externally to the Web application. 
+
+- To use external resources in the Web application, you resolve the JNDI resource name that the application uses with the global JNDI resource name using deployment descriptors. 
+
+#### Tomcat
+- To declare a JNDI DataSource for the MySQL database above, create a Resource XML element:
+- Add this element inside the root element <Context> in a `context.xml file`. There are two places where the context.xml file can reside (create one if not exist):
+  - Inside `/META-INF` directory of a web application: the JNDI DataSource is only available to the application itself, thus it cannot be shared among other ones. In addition, this makes the configuration dependent on the application.
+  - Inside `$CATALINA_BASE/conf` directory: this is the preferred place because the JNDI DataSource will be available to 
+all web applications and it's independent of any applications.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<Context>               
+<Resource name="jdbc/your-own-database" auth="Container" type="javax.sql.DataSource"
+               maxTotal="100" maxIdle="30" maxWaitMillis="10000"
+               username="your-own-db-user" password="your-own-db-password" driverClassName="com.mysql.cj.jdbc.Driver"
+               url="jdbc:mysql://localhost:3306/your-own-database"/>        
+</Context>
+```
+	
+
