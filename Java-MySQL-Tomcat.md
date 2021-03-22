@@ -73,3 +73,41 @@ all web applications and it's independent of any applications.
 			<version>8.0.22</version>
 		</dependency>
 ```
+# Example
+```java
+@Path("/questionnaire")
+public class QuestionnaireResource {
+	
+	@Path("/message")
+	@GET
+	public Response getMessage() throws SQLException, NamingException   {
+		
+		Connection db = Configuration.getAcademiaConnection();
+		try {
+			
+			PreparedStatement st = db.prepareStatement(
+					"SELECT COUNT(*) as count FROM program"
+					);
+			ResultSet rs = st.executeQuery();
+			
+			int count = 0;
+			
+			if (rs.next()) {
+				count = rs.getInt("count");
+			}
+			
+			
+		
+		JsonObject entry = Json.createObjectBuilder()
+				.add("count", Integer.toString(count)).build();
+				
+		return Response.ok().entity(entry.toString()).build();
+		
+		}
+		finally {
+			db.close();
+		}
+	}
+}
+
+```
