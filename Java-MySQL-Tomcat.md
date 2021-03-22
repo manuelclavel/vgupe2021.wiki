@@ -42,7 +42,7 @@ public class Configuration {
 
 - The resources that you use in a Web application are generally deployed externally to the Web application. 
 
-- To use external resources in the Web application, you resolve the JNDI resource name that the application uses with the global JNDI resource name using deployment descriptors. 
+- To use external resources in the Web application, you resolve the JNDI resource name that the application using deployment descriptors. 
 
 #### Tomcat
 - To declare a JNDI DataSource for the MySQL database above, create a Resource XML element:
