@@ -25,12 +25,12 @@ public class Configuration {
 }
 ```
 
-## Context
+# Context
 
 - This interface represents a naming context, which consists of a set of name-to-object bindings. 
 - It contains methods for examining and updating these bindings. 
 
-### Naming Environment for J2EE Application Components
+## Naming Environment for J2EE Application Components
 
 - The namespace for objects looked up in a J2EE environment is organized into different subcontexts, with the standard prefix `java:comp/env`. In particular,
   - Resource Manager = JDBC
@@ -38,13 +38,13 @@ public class Configuration {
   - JNDI Subcontext = `java:comp/env/jdbc`
 
 	
-### Configuring Resources in a Web Application
+## Configuring Resources in a Web Application
 
 - The resources that you use in a Web application are generally deployed externally to the Web application. 
 
 - To use external resources in the Web application, you resolve the JNDI resource name that the application using deployment descriptors. 
 
-#### Tomcat
+### Tomcat
 - To declare a JNDI DataSource for the MySQL database above, create a Resource XML element:
 - Add this element inside the root element <Context> in a `context.xml file`. There are two places where the context.xml file can reside (create one if not exist):
   - Inside `/META-INF` directory of a web application: the JNDI DataSource is only available to the application itself, thus it cannot be shared among other ones. In addition, this makes the configuration dependent on the application.
