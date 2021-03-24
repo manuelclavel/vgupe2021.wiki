@@ -1,6 +1,18 @@
+# REST architecture
+- REST stands for REpresentational State Transfer (Roy Fielding, 2000).
+- REST is web standards based architecture and uses HTTP Protocol. 
+  - GET − Provides a read only access to a resource.
+  - POST − Used to create a new resource.
+  - DELETE − Used to remove a resource.
+  - PUT − Used to update a existing resource or create a new resource.
+- In REST architecture, a REST Server simply provides access to resources and a REST client accesses and modifies the resources. 
+- Each resource is identified by URIs/ global IDs. 
+- REST uses various representation to represent a resource like text, JSON, XML. JSON is the most popular one.
+
 # Messages
 - RESTful Web Services make use of HTTP protocols as a medium of communication between client and server. 
   - A client sends a message in form of a HTTP Request and the server responds in the form of an HTTP Response. 
+
 ## Request
 - An HTTP Request has five major parts
   - Verb − Indicates the HTTP methods such as `GET`, `POST`, `DELETE`, `PUT`, etc.
