@@ -19,8 +19,9 @@ For example, client (or browser) type, format supported by the client, format of
 # Addressing
 - Addressing refers to locating a resource or multiple resources lying on the server. 
 - Each resource in REST architecture is identified by its URI (Uniform Resource Identifier). A URI is of the following format:
- 
+```
     <protocol>://<service-name>/<ResourceType>/<ResourceID>
+```
 
 - Purpose of an URI is to locate a resource(s) on the server hosting the web service. 
 - Another important attribute of a request is **VERB** which identifies the operation to be performed on the resource. 
