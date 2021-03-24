@@ -1,3 +1,6 @@
+# HTML
+- Create a file `index.html` within the folder `WebContent` in your Eclipse Dynamic Web/JavaEE project
+
 ```html
 <head>
 <title>Questionnaire</title>
@@ -20,5 +23,6 @@
 	<script src="js/script.js"></script>
 
 </body>
-
 ```
+
+# JavaScript/JQuery
