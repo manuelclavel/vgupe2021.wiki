@@ -15,11 +15,18 @@
 - Each resource is identified by URIs/ global IDs. 
 - REST uses various representation to represent a resource like text, JSON, XML. JSON is the most popular one.
 
-# Messages
+# RESTful web services
+- Web services based on REST Architecture are known as RESTful web services. 
+- These web services uses HTTP methods to implement the concept of REST architecture. 
+- A RESTful web service usually defines a URI (Uniform Resource Identifier) for a service, provides resource representation such as JSON and set of HTTP Methods.
+
+# More details
+
+## Messages
 - RESTful Web Services make use of HTTP protocols as a medium of communication between client and server. 
   - A client sends a message in form of a HTTP Request and the server responds in the form of an HTTP Response. 
 
-## Request
+### Request
 - An HTTP Request has five major parts
   - Verb − Indicates the HTTP methods such as `GET`, `POST`, `DELETE`, `PUT`, etc.
   - URI − Uniform Resource Identifier (URI) to identify the resource on the server.
@@ -34,7 +41,7 @@ For example, client (or browser) type, format supported by the client, format of
   - Response Header − Contains metadata for the HTTP Response message as key-value pairs. For example, content length, content type, response date, server type, etc.
   - Response Body − Response message content or Resource representation.
 
-# Addressing
+## Addressing
 - Addressing refers to locating a resource or multiple resources lying on the server. 
 - Each resource in REST architecture is identified by its URI (Uniform Resource Identifier). A URI is of the following format:
 ```
@@ -50,7 +57,7 @@ For example, client (or browser) type, format supported by the client, format of
   - Use HTTP Verb − Always use HTTP Verb like `GET`, `PUT` and `DELETE` to do the operations on the resource. 
 It is not good to use operations name in the URI.
 
-# Methods
+## Methods
 - RESTful web service makes heavy uses of HTTP verbs to determine the operation to be carried out on the specified resource(s). 
   - `GET` operations are read only and are safe.
   - `PUT` and `DELETE` operations are idempotent means their result will always same no matter how many times these operations are invoked.
