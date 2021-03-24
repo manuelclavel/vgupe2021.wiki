@@ -46,7 +46,6 @@ Welcome to the vgupe2021 wiki!
 6. 13872, Vu Duc, Hai
 7. 13948, Nguyen Tien , Dat
 8. 13298 Hoang Xuan , Bac	
-9. 14306, Vo Thanh Minh, Khoi
 
 
 # Data constraints (15/3/2021)
