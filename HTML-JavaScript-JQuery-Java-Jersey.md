@@ -1,4 +1,5 @@
 # HTML
+- Create a folder `js` within the folder `WebContent`
 - Create a file `index.html` within the folder `WebContent` in your Eclipse Dynamic Web/JavaEE project
 
 ```html
@@ -26,3 +27,55 @@
 ```
 
 # JavaScript/JQuery
+
+```javascript
+$(document).ready(function() {
+	$("#submit_questionnaire_bu").on("click",
+		function(event) {
+			getExample()
+			getProgramsCount()
+		})
+})
+
+
+function getExample() {
+	$.ajax({
+		type: 'GET',
+		url: "rest/example",
+		success: function(data, textStatus, jqXHR) {
+			alert(data)
+		}
+	})
+}
+
+function getProgramsCount() {
+	$.ajax({
+		type: 'GET',
+		contentType: "application/json",
+		url: "rest/programs/count",
+		success: function(data, textStatus, jqXHR) {
+			alert(data)
+		}
+	})
+}
+```
+
+- Create 
+
+# Java/Jersey
+- Create a class `ExampleResource` in the package `com.vgu.sqm.questionnaire` within
+the folder `Java Resources | src`.
+
+```java
+package com.vgu.sqm.questionnaire;
+import javax.ws.rs.GET;
+import javax.ws.rs.Path;
+
+@Path("/example")
+public class ExampleResource {
+	@GET
+	public String getMessage()    {
+		return "Hello World!";
+	}
+}
+```
