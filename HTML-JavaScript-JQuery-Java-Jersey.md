@@ -45,7 +45,7 @@ function getExample() {
 		success: function(data, textStatus, jqXHR) {
 			alert(data)
 		}
-	})
+	});
 }
 
 function getProgramsCount() {
