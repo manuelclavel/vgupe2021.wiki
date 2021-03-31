@@ -179,6 +179,25 @@ _When data is passed as a string it should already be encoded using the correct 
 - A string containing the URL to which the request is sent.
 
 
+# Jersey
+- Jersey is a framework for developing RESTful Web Services in Java. 
+- It is a reference implementation of the Java API for RESTful Web Services (JAX-RS) specification.
+
+## JAX-RS @PathParam
+
+> The JAX-RS @PathParam _annotation_ **binds** the value of a URI template parameter 
+> or a path segment containing the template parameter to a resource **method parameter**, 
+> resource class field, or resource class bean property. 
+
+## JAX-RS @Produces
+> The JAX-RS @Produces _annotation_  specifies the type of output this method (or web service) will produce. 
+
+## JAX-RS @Consumes
+> The JAX-RS @Consumes _annotation_  is used to specify the MIME media types a REST resource can consume. 
+
+***
+
+
 # Example
 ## Inserting a new academic year (code, name) in the database
 
