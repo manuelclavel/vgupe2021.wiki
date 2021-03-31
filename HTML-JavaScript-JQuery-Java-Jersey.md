@@ -125,7 +125,133 @@ public class ProgramResource {
 }
 ```
 
+# jQuery.ajax
+- `jQuery.ajax( url [, settings ] )`
+  - **url**
+    - Type: String
+    - A string containing the URL to which the request is sent.
+  - **settings**
+    - Type: PlainObject
+    - A set of key/value pairs that configure the Ajax request. 
+      All settings are optional. A default can be set for any option with $.ajaxSetup().
+
+## contentType
+
+- default: `'application/x-www-form-urlencoded; charset=UTF-8'`
+- Type: Boolean or String
+- When sending data to the server, use this content type. 
+- **Note**: The W3C XMLHttpRequest specification dictates that the charset is always UTF-8; specifying another charset 
+will not force the browser to change the encoding. 
+- **Note**: For cross-domain requests, setting the content type to anything other than application/x-www-form-urlencoded, 
+multipart/form-data, or text/plain will trigger the browser to send a preflight OPTIONS request to the server.
+
+> A web page may freely embed cross-origin images, stylesheets, scripts, iframes, and videos. Certain "cross-domain" requests, 
+> notably Ajax requests, are forbidden by default by the same-origin security policy. CORS defines a way in which a browser 
+> and server can interact to determine whether it is safe to allow the cross-origin request.
+> It allows for more freedom and functionality than purely same-origin requests, but is more secure than simply 
+> allowing all cross-origin requests.
+
+## data
+- Type: PlainObject or String or Array
+- Data to be sent to the server. If the HTTP method is one that cannot have an entity body, such as GET, 
+the data is appended to the URL. 
+_When data is passed as a string it should already be encoded using the correct encoding for contentType_.
+
+## dataType 
+- Type: String 
+- The type of data that you're expecting back from the server.
+
+## success
+- Type: Function( Anything data, String textStatus, jqXHR jqXHR )
+- A function to be called if the request succeeds. The function gets passed three arguments: 
+  - The data returned from the server, _formatted according to the dataType parameter_; 
+  - a string describing the status; 
+  - and the jqXHR object.
+
+## url 
+- Type: String
+- A string containing the URL to which the request is sent.
+
+
 # Example
+## Inserting a new academic year (code, name) in the database
+
+## HTML/Javascript/JQuery
+```javascript
+
+// new_button is a button-element declared somewhere
+// new_academic_year_code is an input-element declared somewhere
+// new_academic_year_name is an input-element declared somewhere.
+
+$("#new_button").click(function() {
+  var new_academic_year_code = document.getElementById("new_academic_year_code")
+  var new_academic_year_name = document.getElementById("new_academic_year_name")
+  var code = $(new_academic_year_code).prop("value")
+  var name = $(new_academic_year_name).prop("value")
+  // maybe some added code for input validation
+  insertAcademicYear(code, name);
+}
+			
+
+```javascript
+function insertAcademicYear(code, name) {
+	let academicyear = {
+		"code": code,
+		"name": name
+	};
+	$.ajax({
+		type: 'POST',
+		contentType: "application/json",
+		url: "rest/academia/academicyears",
+		data: JSON.stringify(academicyear),
+		dataType: "text",
+		success: function(data, textStatus, jqXHR) {
+			alert(data)
+		}
+	})
+}
+```
+
+## Deleting an academic year (id) in the database 
+```javascript
+function deleteAcademicYear(id) {
+	$.ajax({
+		type: 'DELETE',
+		contentType: "application/json",
+		url: "rest/academia/academicyears/" + id,
+		dataType: "text",
+		success: function(data, textStatus, jqXHR) {
+			alert(data)
+		}
+	})
+}
+
+```
+
+## Java/Jersey
+- Create a class `AcademicYear`
+```java
+package com.vgu.sqm.mas.model;
+
+public class AcademicYear {
+	private String name;
+	private String code;
+	
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public String getCode() {
+		return code;
+	}
+	public void setCode(String code) {
+		this.code = code;
+	}	
+}
+
+```
 
 - Create a class `AcademiaResource`
 
@@ -173,7 +299,8 @@ public class AcademiaResource {
 		try {
 			PreparedStatement st;
 			try {
-				st = db.prepareStatement("INSERT INTO academic_year (code, name) VALUES (?, ?)");
+				st = db.prepareStatement("INSERT INTO academic_year (code, name) 
+                                                          VALUES (?, ?)");
 				st.setString(1, academicyear.getCode());
 				st.setString(2, academicyear.getName());
 				st.executeUpdate();
@@ -199,7 +326,8 @@ public class AcademiaResource {
 		try {
 			PreparedStatement st;
 			try {
-				st = db.prepareStatement("DELETE FROM academic_year WHERE academic_year_id = ?");
+				st = db.prepareStatement("DELETE FROM academic_year 
+                                                         WHERE academic_year_id = ?");
 				st.setInt(1, id);
 				st.executeUpdate();
 				return Response.ok().entity("Academic year successfully deleted").build();
