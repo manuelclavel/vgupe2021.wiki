@@ -60,7 +60,6 @@ function getProgramsCount() {
 }
 ```
 
-- Create 
 
 # Java/Jersey
 - Create a class `ExampleResource` in the package `com.vgu.sqm.questionnaire` within
@@ -124,4 +123,105 @@ public class ProgramResource {
 		}
 	}
 }
+```
+
+# Example
+
+
+```java
+@Path("/academia")
+public class AcademiaResource {
+
+	/* academic years */
+	@Path("/academicyears")
+	@GET
+	public Response getAcademicYears() throws SQLException, NamingException  {
+		
+		Connection db = Configuration.getAcademiaConnection();
+				try {
+					JsonArrayBuilder academicYearsArrayBuilder = Json.createArrayBuilder();
+					PreparedStatement st = db.prepareStatement(
+							"SELECT code as code, name as name, academic_year_id as academic_year_id FROM academic_year"
+							);
+					ResultSet rs = st.executeQuery();
+					
+					while (rs.next()) {
+						JsonObject entry = Json.createObjectBuilder()
+								.add("academic_year_id", rs.getInt("academic_year_id"))
+								.add("code", rs.getString("code"))
+								.add("name", rs.getString("name"))
+								.build();
+						academicYearsArrayBuilder.add(entry);	
+					}	
+					return Response.ok().entity(academicYearsArrayBuilder.build().toString())
+							.build();
+				}
+
+				finally {
+					db.close();
+				}
+	}
+	
+	@Path("/academicyears")
+	@POST
+	@Consumes(MediaType.APPLICATION_JSON)
+	public Response insertAcademicYear(AcademicYear academicyear) throws SQLException, NamingException   {
+		
+		Connection db = Configuration.getAcademiaConnection();
+				try {
+					PreparedStatement st;
+					try {
+						st = db.prepareStatement(
+								"INSERT INTO academic_year (code, name) VALUES (?, ?)"
+								);
+						st.setString(1, academicyear.getCode());
+						st.setString(2, academicyear.getName());
+						st.executeUpdate();
+						return Response.ok().entity("New academic year successfully inserted")
+								.build();
+						
+					} catch (SQLException e) {
+						e.printStackTrace();
+						return Response.ok().entity(e.toString())
+								.build();
+					}
+					
+				} 
+
+				finally {
+					db.close();
+				}
+	}
+	
+	
+	@Path("/academicyears/{id}")
+	@DELETE
+	public Response deleteAcademicYear(@PathParam("id") int id) throws SQLException, NamingException   {
+		
+		Connection db = Configuration.getAcademiaConnection();
+				try {
+					PreparedStatement st;
+					try {
+						st = db.prepareStatement(
+								"DELETE FROM academic_year WHERE academic_year_id = ?"
+								);
+						st.setInt(1, id);
+						st.executeUpdate();
+						return Response.ok().entity("Academic year successfully deleted")
+								.build();
+						
+					} catch (SQLException e) {
+						e.printStackTrace();
+						return Response.ok().entity(e.toString())
+								.build();
+					}
+					
+				} 
+
+				finally {
+					db.close();
+				}
+	}
+	
+
 ```
