@@ -126,6 +126,9 @@ public class ProgramResource {
 ```
 
 # jQuery.ajax
+
+- **Description:** Perform an asynchronous HTTP (Ajax) request.
+
 - `jQuery.ajax( url [, settings ] )`
   - **url**
     - Type: String
@@ -134,6 +137,9 @@ public class ProgramResource {
     - Type: PlainObject
     - A set of key/value pairs that configure the Ajax request. 
       All settings are optional. A default can be set for any option with $.ajaxSetup().
+
+
+- `jQuery.ajax( [ settings ] )`
 
 ## contentType
 
