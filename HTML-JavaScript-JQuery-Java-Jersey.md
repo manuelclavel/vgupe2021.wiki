@@ -145,15 +145,18 @@ public class AcademiaResource {
 		try {
 			JsonArrayBuilder academicYearsArrayBuilder = Json.createArrayBuilder();
 			PreparedStatement st = db.prepareStatement(
-					"SELECT code as code, name as name, academic_year_id as academic_year_id FROM academic_year");
+					"SELECT code as code, name as name, 
+                                         academic_year_id as academic_year_id FROM academic_year");
 			ResultSet rs = st.executeQuery();
 
 			while (rs.next()) {
-				JsonObject entry = Json.createObjectBuilder().add("academic_year_id", rs.getInt("academic_year_id"))
-						.add("code", rs.getString("code")).add("name", rs.getString("name")).build();
-				academicYearsArrayBuilder.add(entry);
+				JsonObject entry = Json.createObjectBuilder()
+                                           .add("academic_year_id", rs.getInt("academic_year_id"))
+                                           .add("code", rs.getString("code"))
+                                           .add("name", rs.getString("name")).build();	
+                         academicYearsArrayBuilder.add(entry);
 			}
-			return Response.ok().entity(academicYearsArrayBuilder.build().toString()).build();
+ 			return Response.ok().entity(academicYearsArrayBuilder.build().toString()).build();
 		}
 
 		finally {
