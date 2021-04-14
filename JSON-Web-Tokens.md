@@ -44,7 +44,7 @@ Check the link above for the latest installation dependencies.
      <artifactId>jjwt</artifactId>
      <version>0.9.1</version>
 </dependency>
-
+```
 #### Examples
 ```java
    private String issueToken(User authUser) throws NamingException {
