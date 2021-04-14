@@ -15,10 +15,23 @@ Cookies.remove('sqmvgu', { path: '/' });
 ```
 
 # Java
-### Cookies
+## To handle cookies
+- [NewCookie](https://docs.oracle.com/javaee/7/api/javax/ws/rs/core/NewCookie.html)
 
+```java
+import javax.ws.rs.core.NewCookie;
+```
 
-### JWT token
+Used to create a new HTTP cookie, transferred in a response.
+
+### Example
+```java
+NewCookie cookie = new NewCookie("sqmvsa", authToken, "/", "", "auth_token", NewCookie.DEFAULT_MAX_AGE, false);
+
+return Response.ok("OK").cookie(cookie).build();
+```
+
+## To handle JWT tokens
 - [jjwt](https://github.com/jwtk/jjwt/)
 
 - Note: the following dependency is obsolete (but still  working for certain, simple scenarios).
