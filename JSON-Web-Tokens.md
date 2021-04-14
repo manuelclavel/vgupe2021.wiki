@@ -12,6 +12,7 @@ crossorigin="anonymous"></script>
 ```javascript
 var cookie = Cookies.get("sqmvsa"); 
 Cookies.remove('sqmvgu', { path: '/' }); 
+```
 
 # Java
 ### Cookies
